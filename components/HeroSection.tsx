@@ -260,13 +260,13 @@ export default function HeroSection() {
           {/* Food chips */}
           <div className="flex flex-wrap gap-6 sm:gap-10">
             <FoodChip
-              image="https://plus.unsplash.com/premium_photo-1683619761492-639240d29bb5?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              image="/burger.avif"
               name="Burger"
               price="$10.25"
               delay={0.3}
             />
             <FoodChip
-              image="https://plus.unsplash.com/premium_photo-1673439304183-8840bd0dc1bf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              image="/pizza2.avif"
               name="Pizza"
               price="$20.25"
               delay={0.4}
@@ -291,7 +291,7 @@ export default function HeroSection() {
             style={{ borderRadius: "50%" }}
           >
             <Image
-              src="https://plus.unsplash.com/premium_photo-1673439304183-8840bd0dc1bf?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src="/Pizza.avif"
               alt="Delicious pizza"
               fill
               className="object-cover"
