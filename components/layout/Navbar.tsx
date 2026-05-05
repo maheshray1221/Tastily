@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, easeIn } from "framer-motion";
 
 /* ─────────────────────────────────────────────
    TYPES
@@ -25,7 +25,7 @@ const mobileMenu = {
     opacity: 1,
     y: 0,
     height: "auto",
-    transition: { duration: 0.35, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.35, ease: easeIn },
   },
   exit: {
     opacity: 0,
